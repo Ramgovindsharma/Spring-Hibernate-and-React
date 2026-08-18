@@ -1,0 +1,15 @@
+
+
+.main{
+   display: flex;
+   row-gap: 5px;
+   padding-top: 20px;
+}
+.all{
+  min-width: 100px;
+  min-height: 100px;
+  text-align: center;
+  line-height: 4px;
+  border: 2px solid gray;
+  margin-top: 10px;
+}
